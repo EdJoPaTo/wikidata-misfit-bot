@@ -8,7 +8,7 @@
 		"test": "tsc && oxlint && oxfmt --check && node --enable-source-maps --test"
 	},
 	"dependencies": {
-		"grammy": "^1.36.1",
+		"grammy": "^1.48.0",
 		"telegraf-middleware-console-time": "^3.0.0",
 		"telegraf-wikibase": "^0.14.0",
 		"wikibase-sdk": "^11.6.6"
